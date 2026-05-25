@@ -1,6 +1,6 @@
 # Agrupamento k-means no dataset Iris
 
-Este repositório apresenta um exemplo completo e didático de clusterização usando o algoritmo k-means aplicado ao clássico dataset Iris, com Python e scikit-learn.
+Este repositório apresenta um exemplo completo e didático de clusterização usando o algoritmo k-means aplicado ao clássico *dataset* Iris, com Python e scikit-learn.
 
 ## Objetivos
 - Demonstrar todas as etapas para aplicar, visualizar e avaliar o k-means.
@@ -16,6 +16,4 @@ Este repositório apresenta um exemplo completo e didático de clusterização u
 - Métodos gráficos e métricas quantitativas para avaliação dos clusters
 - Comparação com os rótulos reais das espécies
 - Discussão final sobre resultados
-
-Acesse, copie ou adapte os arquivos conforme sua necessidade!
 
